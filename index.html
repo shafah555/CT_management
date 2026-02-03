@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RUET CT Management</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <!-- Login View -->
+      <section id="login-view" class="view view--active login-view">
+        <div class="login-overlay"></div>
+        <div class="login-card">
+          <div class="login-header">
+            <img
+              src="image.png"
+              alt="RUET Logo"
+              class="login-logo"
+            />
+            <div>
+              <h1>RUET CT Management System</h1>
+              <p>Heaven's Light is Our Guide</p>
+            </div>
+          </div>
+          <form id="login-form" class="login-form">
+            <div class="form-group">
+              <label for="login-email">Email</label>
+              <input
+                type="email"
+                id="login-email"
+                placeholder="name@student.ruet.ac.bd"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="login-password">Password</label>
+              <input
+                type="password"
+                id="login-password"
+                placeholder="Enter your password"
+                required
+              />
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Login
+            </button>
+            <p id="login-error" class="form-error"></p>
+          </form>
+          <div class="login-footer">
+            <span class="badge badge-student">Student</span>
+            <span class="badge badge-teacher">Teacher</span>
+            <span class="badge badge-admin">Admin</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Layout (for authenticated users) -->
+      <section id="main-layout" class="view">
+        <aside class="sidebar">
+          <div class="sidebar-header">
+            <img
+              src="image.png"
+              alt="RUET Logo"
+              class="sidebar-logo"
+            />
+            <div>
+              <h2>RUET</h2>
+              <p>CT Management</p>
+            </div>
+          </div>
+          <nav id="sidebar-menu" class="sidebar-menu">
+            <!-- Filled dynamically based on role -->
+          </nav>
+          <div class="sidebar-footer">
+            <div class="user-info">
+              <span id="user-name"></span>
+              <small id="user-role"></small>
+            </div>
+            <button id="logout-btn" class="btn btn-ghost">Logout</button>
+          </div>
+        </aside>
+
+        <main class="main-content">
+          <header class="topbar">
+            <h1 id="page-title">Dashboard</h1>
+            <div id="topbar-status" class="topbar-status">Ready</div>
+          </header>
+
+          <section id="content-area">
+            <!-- Dynamic content goes here -->
+          </section>
+        </main>
+      </section>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+
